@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKALA Intro</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f4f6f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      padding: 40px;
+      text-align: center;
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      margin-bottom: 12px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Hello, World!</h1>
+    <p>SKALA 첫 번째 웹페이지입니다.</p>
+    <button onclick="showMessage()">클릭해 보세요</button>
+  </main>
+
+  <script>
+    function showMessage() {
+      alert("Hello, SKALA!");
+    }
+  </script>
+</body>
+</html>
